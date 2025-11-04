@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caio — Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Caio</h1>
+        <p class="subtitle">Aluno — Técnico em Informática para Internet</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cta" onclick="document.getElementById('contato').scrollIntoView()">Entrar em contato</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <h2>Olá — eu sou o Caio</h2>
+            <p>Aluno do <strong>Maria Mônica Vale</strong>, cursando Técnico em Informática para Internet. Gosto de trabalhar em equipe, aprender sempre e jogar games nas horas livres.</p>
+            <p class="lead">Buscando oportunidades para crescer como desenvolvedor front-end e colaborar em projetos criativos.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#projetos">Ver projetos</a>
+              <a class="btn ghost" href="#contato">Me contate</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="avatar-placeholder">Caio</div>
+            <ul class="quick-info">
+              <li><strong>Escola:</strong> Maria Mônica Vale</li>
+              <li><strong>Curso:</strong> Técnico em Informática para Internet</li>
+              <li><strong>Interesses:</strong> Trabalho em equipe, jogos eletrônicos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="container">
+        <h3>Sobre mim</h3>
+        <p>Sou estudante dedicado, com vontade de aprender tecnologias web, colaborar em times e criar interfaces funcionais. Tenho facilidade em comunicação e sou receptivo a feedbacks. Nos meus tempos livres gosto de jogar jogos eletrônicos — isso também me inspira a pensar em experiências interativas.</p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section alt">
+      <div class="container">
+        <h3>Habilidades</h3>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>Front-end</h4>
+            <p>HTML5, CSS3, conceitos de responsividade e acessibilidade.</p>
+          </div>
+          <div class="skill">
+            <h4>Trabalho em equipe</h4>
+            <p>Comunicação, colaboração e organização em projetos coletivos.</p>
+          </div>
+          <div class="skill">
+            <h4>Games & UX</h4>
+            <p>Noções de design de interação e foco em experiência do usuário.</p>
+          </div>
+          <div class="skill">
+            <h4>Outros</h4>
+            <p>Curiosidade por Javascript, Git, e aprendizagem contínua.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <div class="container">
+        <h3>Projetos</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h4>Site Institucional</h4>
+            <p>Landing page para uma escola (HTML/CSS responsivo). Layout limpo e moderno.</p>
+          </article>
+
+          <article class="project-card">
+            <h4>Portfólio de Jogos</h4>
+            <p>Galeria de jogos favoritos com design interativo e dinâmico.</p>
+          </article>
+
+          <article class="project-card">
+            <h4>Mini-jogo Web</h4>
+            <p>Protótipo de jogo simples para praticar lógica e interação web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section alt contact-section">
+      <div class="container">
+        <h3>Contato</h3>
+        <p>Quer conversar sobre um projeto ou parceria? Envie uma mensagem.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Formulário de exemplo!');">
+          <label>
+            Nome
+            <input type="text" placeholder="Seu nome" required>
+          </label>
+          <label>
+            E-mail
+            <input type="email" placeholder="seuemail@exemplo.com" required>
+          </label>
+          <label>
+            Mensagem
+            <textarea rows="4" placeholder="Escreva aqui..." required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn" type="submit">Enviar</button>
+            <button class="btn ghost" type="reset">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Caio — Aluno do Maria Mônica Vale</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
